@@ -16,9 +16,9 @@ and use this data in different ways than the standard setup provides.
 > documentation for other roles so that you understand the different use cases
 > we need to keep supporting.
 
-- [Frontend Developer Resources](Frontend-Developer-Resources.md)
-- [Data Pipeline Developer Resources](Data-Pipeline-Developer-Resources.md)
+- [[Frontend Developer Resources|Frontend-Developer-Resources.md]]
+- [[Data Pipeline Developer Resources|Data-Pipeline-Developer-Resources.md]]
 
 ## Resources for Data Scientists
 
-- [Data Scientist Resources](Data-Scientist-Resources.md)
+- [[Data Scientist Resources|Data-Scientist-Resources.md]]
