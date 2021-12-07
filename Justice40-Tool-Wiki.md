@@ -1,5 +1,3 @@
-# Justice40 Tool Wiki
-
 Welcome to the Justice40 Tool wiki!
 
 If you are new here, start by reading the [project
